@@ -14,7 +14,7 @@ packer {
 # which ami to use as the base and where to save it
 source "amazon-ebs" "ubuntu" {
   region        = "eu-west-2"
-  ami_name      = "ubuntu-packer-ami-{{timestamp}}""
+  ami_name      = "ubuntu-packer-ami-{{timestamp}}"
   instance_type = "t2.medium"
   source_ami    = "ami-0224ce6f9504665ee"
   ssh_username  = "ubuntu"
